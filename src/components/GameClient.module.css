@@ -1,0 +1,144 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.turnoHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-6);
+  background: var(--surface);
+  border-bottom: 1px solid var(--rule);
+  flex-wrap: wrap;
+}
+
+.directionLabel {
+  font-size: 0.875rem;
+  color: var(--muted);
+  font-weight: 500;
+  min-width: 0;
+}
+
+.resetIcon {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  color: var(--muted);
+  font-size: 1.25rem;
+  transition: background 120ms ease, color 120ms ease, border-color 120ms ease;
+}
+.resetIcon:hover {
+  background: var(--bg-2);
+  color: var(--ink);
+  border-color: var(--muted-2);
+}
+
+.turnoMain {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-12) var(--space-4);
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  gap: var(--space-8);
+}
+
+.actions {
+  width: 100%;
+  margin-top: var(--space-8);
+}
+
+.evalButtons {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+@media (min-width: 600px) {
+  .evalButtons {
+    flex-direction: row;
+  }
+}
+
+/* Pantalla Fin de Ronda */
+
+.finMain {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-12) var(--space-4);
+  max-width: 480px;
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  gap: var(--space-4);
+}
+
+.finIcon {
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.finTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--ink);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.finStats {
+  margin: var(--space-4) 0;
+}
+.finStats p {
+  margin: var(--space-2) 0;
+  color: var(--ink);
+}
+.finStatsHint {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+.finActions {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.linkButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: var(--space-3) var(--space-6);
+  border: 1px solid var(--muted-2);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 150ms ease, border-color 150ms ease;
+}
+.linkButton:hover {
+  background: var(--bg-2);
+  border-color: var(--muted-2);
+  color: var(--ink);
+}
