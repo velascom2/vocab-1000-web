@@ -25,7 +25,11 @@ export function Button({
         .join(" ")}
       {...rest}
     >
-      {icon && <span className={styles.icon} aria-hidden="true">{icon}</span>}
+      {icon && (
+        <span className={styles.icon} aria-hidden="true">
+          {icon}
+        </span>
+      )}
       <span className={styles.label}>{children}</span>
     </button>
   );

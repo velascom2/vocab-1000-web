@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { IconInfo, IconMenu } from "./icons";
 import styles from "./Header.module.css";
+import { IconInfo, IconMenu } from "./icons";
 
 type HeaderProps = {
   variant?: "home" | "turno";
@@ -17,12 +17,7 @@ export function Header({ variant = "home" }: HeaderProps) {
           vocab<span className={styles.brandNum}>·1000</span>
         </span>
       </Link>
-      <Link
-        href="/acerca-de"
-        className={styles.info}
-        aria-label="Acerca de"
-        title="Acerca de"
-      >
+      <Link href="/acerca-de" className={styles.info} aria-label="Acerca de" title="Acerca de">
         <IconInfo size={20} />
       </Link>
     </header>

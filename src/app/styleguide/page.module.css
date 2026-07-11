@@ -71,7 +71,9 @@
   color: var(--ink-2);
   text-decoration: none;
   font-size: 14px;
-  transition: background 0.15s, color 0.15s;
+  transition:
+    background 0.15s,
+    color 0.15s;
 }
 
 .tocLink:hover {
@@ -503,7 +505,11 @@
   font-weight: 500;
   border: none;
   cursor: pointer;
-  transition: background 0.15s, color 0.15s, box-shadow 0.15s, transform 0.12s;
+  transition:
+    background 0.15s,
+    color 0.15s,
+    box-shadow 0.15s,
+    transform 0.12s;
   white-space: nowrap;
 }
 
@@ -568,7 +574,7 @@
 
 .btnSuccess {
   background: var(--success);
-  color: #FBFBF7;
+  color: #fbfbf7;
 }
 
 .btnSuccess:hover:not(:disabled) {
@@ -577,7 +583,7 @@
 
 .btnDanger {
   background: var(--danger);
-  color: #FBFBF7;
+  color: #fbfbf7;
 }
 
 .btnDanger:hover:not(:disabled) {
@@ -983,9 +989,9 @@
 }
 
 .bannerWarning {
-  background: #FCEFD9;
-  color: #6B4514;
-  border-left-color: #B45309;
+  background: #fcefd9;
+  color: #6b4514;
+  border-left-color: #b45309;
 }
 
 .bannerInfo {
@@ -995,14 +1001,14 @@
 }
 
 .bannerSuccess {
-  background: #D9EBD8;
-  color: #15452C;
+  background: #d9ebd8;
+  color: #15452c;
   border-left-color: var(--success);
 }
 
 .bannerDanger {
   background: var(--danger-bg);
-  color: #5B1813;
+  color: #5b1813;
   border-left-color: var(--danger);
 }
 

@@ -44,7 +44,7 @@
 }
 
 .license {
-  font-size: 0.875rem !important;
+  font-size: 0.875rem;
 }
 
 .externalLink {
@@ -67,7 +67,9 @@
   color: var(--ink);
   font-size: 1rem;
   width: fit-content;
-  transition: background 120ms ease, border-color 120ms ease;
+  transition:
+    background 120ms ease,
+    border-color 120ms ease;
 }
 
 .closeBtn:hover {

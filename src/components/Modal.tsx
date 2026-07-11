@@ -51,7 +51,7 @@ export function Modal({
     <dialog
       ref={dialogRef}
       className={styles.dialog}
-      onClick={(e) => {
+      onPointerDown={(e) => {
         // Click fuera del contenido (en el backdrop) cancela.
         if (e.target === dialogRef.current) onCancel();
       }}

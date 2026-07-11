@@ -11,6 +11,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
+    "test:e2e:local": "EXTERNAL_BASE_URL=http://vocab.localhost:4101 playwright test",
     "catalog:build": "node scripts/build-catalog.mjs"
   },
   "dependencies": {

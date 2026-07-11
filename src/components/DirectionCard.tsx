@@ -5,8 +5,8 @@ import { useState } from "react";
 import type { Direction } from "@/catalog/types";
 import { useGameStore } from "@/store/game";
 import { Button } from "./Button";
-import { Modal } from "./Modal";
 import styles from "./DirectionCard.module.css";
+import { Modal } from "./Modal";
 
 type CardProps = {
   direction: Direction;
@@ -53,11 +53,7 @@ export function DirectionCard({ direction, from, to }: CardProps) {
     <article className={styles.card}>
       <p className={styles.dirLabel}>
         {from} <span aria-hidden="true">→</span> {to}
-        {isCompleted && (
-          <span className={styles.completedBadge} aria-label="Completada">
-            ✓ Completada
-          </span>
-        )}
+        {isCompleted && <span className={styles.completedBadge}>✓ Completada</span>}
       </p>
       <div className={styles.stats}>
         <span className={styles.score}>
@@ -88,8 +84,11 @@ export function DirectionCard({ direction, from, to }: CardProps) {
         title={`¿Reiniciar la ronda de ${from} → ${to}?`}
         body={
           <>
-            Tu progreso actual (<strong>{ds.correct.length} / {total}</strong>) se
-            perderá. La otra dirección no se toca.
+            Tu progreso actual (
+            <strong>
+              {ds.correct.length} / {total}
+            </strong>
+            ) se perderá. La otra dirección no se toca.
           </>
         }
         confirmLabel="Sí, reiniciar"

@@ -3,8 +3,8 @@
 import { useRouter } from "next/navigation";
 import type { Direction } from "@/catalog/types";
 import { useGameStore } from "@/store/game";
-import { ProgressDual } from "./ProgressDual";
 import styles from "./DirectionSwitch.module.css";
+import { ProgressDual } from "./ProgressDual";
 
 const DIRECTION_HREF: Record<Direction, string> = {
   en_es: "/jugar/en-es",
@@ -58,7 +58,9 @@ export function DirectionSwitch() {
         <span className={styles.otherInfo}>
           <span className={styles.dirShort}>{LABELS[other].short}</span>
           <span className={styles.miniProgress}>
-            {otherState ? `${otherState.correct.length}/${totalFor(other)}` : `0/${totalFor(other)}`}
+            {otherState
+              ? `${otherState.correct.length}/${totalFor(other)}`
+              : `0/${totalFor(other)}`}
           </span>
         </span>
       </button>

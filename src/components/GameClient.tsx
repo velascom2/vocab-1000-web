@@ -9,10 +9,10 @@ import { Acepciones } from "./Acepciones";
 import { Button } from "./Button";
 import { DirectionSwitch } from "./DirectionSwitch";
 import { Footer } from "./Footer";
+import styles from "./GameClient.module.css";
 import { Header } from "./Header";
 import { Modal } from "./Modal";
 import { WordDisplay } from "./WordDisplay";
-import styles from "./GameClient.module.css";
 
 type GameClientProps = {
   initialDirection: Direction;
@@ -175,8 +175,11 @@ export function GameClient({ initialDirection }: GameClientProps) {
         title={`¿Reiniciar la ronda de ${label.from} → ${label.to}?`}
         body={
           <>
-            Tu progreso actual (<strong>{correct} / {total}</strong>) se perderá. La otra
-            dirección no se toca.
+            Tu progreso actual (
+            <strong>
+              {correct} / {total}
+            </strong>
+            ) se perderá. La otra dirección no se toca.
           </>
         }
         confirmLabel="Sí, reiniciar"

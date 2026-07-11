@@ -371,8 +371,8 @@ export default function StyleguidePage() {
             Esta guía documenta el sistema visual del rediseño de mayo 2026 del piloto{" "}
             <strong>vocab-1000</strong>. Reemplaza la guía anterior (terminal sobre blanco,
             monoespaciada). El núcleo del cambio: papel cálido + tinta + un acento verde sobrio,
-            tipografía pareada (serif Newsreader para la palabra-protagonista, sans Manrope para
-            UI, mono JetBrains Mono solo para microcopy técnico).
+            tipografía pareada (serif Newsreader para la palabra-protagonista, sans Manrope para UI,
+            mono JetBrains Mono solo para microcopy técnico).
           </p>
         </header>
 
@@ -383,9 +383,9 @@ export default function StyleguidePage() {
             <h2 className={styles.sectionTitle}>Colores</h2>
           </div>
           <p className={styles.sectionIntro}>
-            Paleta &ldquo;papel + tinta + esmeralda&rdquo;. Fondos cálidos, tinta casi-negra,
-            acento verde profundo. Sin gradientes. Contraste verificado en todos los pares
-            texto/fondo (≥ 4.5:1 AA, ≥ 7:1 AAA donde es posible).
+            Paleta &ldquo;papel + tinta + esmeralda&rdquo;. Fondos cálidos, tinta casi-negra, acento
+            verde profundo. Sin gradientes. Contraste verificado en todos los pares texto/fondo (≥
+            4.5:1 AA, ≥ 7:1 AAA donde es posible).
           </p>
 
           <p className={styles.subhead}>Fondos</p>
@@ -454,9 +454,7 @@ export default function StyleguidePage() {
             <div className={styles.typeRow}>
               <div className={styles.typeMeta}>
                 <span className={styles.typeMetaToken}>word/display</span>
-                <span className={styles.typeMetaSpec}>
-                  Serif 500 · 96px · ln 1 · ls -0.03em
-                </span>
+                <span className={styles.typeMetaSpec}>Serif 500 · 96px · ln 1 · ls -0.03em</span>
               </div>
               <div className={`${styles.typeSpecimen} ${styles.specDisplay}`}>understand</div>
             </div>
@@ -472,9 +470,7 @@ export default function StyleguidePage() {
             <div className={styles.typeRow}>
               <div className={styles.typeMeta}>
                 <span className={styles.typeMetaToken}>title</span>
-                <span className={styles.typeMetaSpec}>
-                  Serif 500 · 36px · ln 1.05 · ls -0.02em
-                </span>
+                <span className={styles.typeMetaSpec}>Serif 500 · 36px · ln 1.05 · ls -0.02em</span>
               </div>
               <div className={`${styles.typeSpecimen} ${styles.specTitle}`}>
                 ¿Reiniciar la ronda?
@@ -483,9 +479,7 @@ export default function StyleguidePage() {
             <div className={styles.typeRow}>
               <div className={styles.typeMeta}>
                 <span className={styles.typeMetaToken}>subtitle</span>
-                <span className={styles.typeMetaSpec}>
-                  Serif 500 · 24px · ln 1.1 · ls -0.015em
-                </span>
+                <span className={styles.typeMetaSpec}>Serif 500 · 24px · ln 1.1 · ls -0.015em</span>
               </div>
               <div className={`${styles.typeSpecimen} ${styles.specSubtitle}`}>
                 Español → Inglés
@@ -506,8 +500,7 @@ export default function StyleguidePage() {
                 <span className={styles.typeMetaSpec}>Sans 400 · 15px · ln 1.55</span>
               </div>
               <div className={`${styles.typeSpecimen} ${styles.specBody}`}>
-                El catálogo deriva de NGSL. Filtramos palabras-función vacías de valor
-                pedagógico.
+                El catálogo deriva de NGSL. Filtramos palabras-función vacías de valor pedagógico.
               </div>
             </div>
             <div className={styles.typeRow}>
@@ -538,8 +531,8 @@ export default function StyleguidePage() {
             <h2 className={styles.sectionTitle}>Espaciado</h2>
           </div>
           <p className={styles.sectionIntro}>
-            Escala 4-pt extendida. Los espacios pequeños son rítmicos; los grandes (12, 16, 24)
-            son los que crean el &ldquo;aire editorial&rdquo; característico del rediseño.
+            Escala 4-pt extendida. Los espacios pequeños son rítmicos; los grandes (12, 16, 24) son
+            los que crean el &ldquo;aire editorial&rdquo; característico del rediseño.
           </p>
           <div>
             {SPACES.map((s) => (
@@ -666,7 +659,10 @@ export default function StyleguidePage() {
           </div>
           <div className={styles.demoGrid}>
             <span className={styles.demoLabel}>eval / success</span>
-            <button type="button" className={`${styles.btn} ${styles.btnEval} ${styles.btnSuccess}`}>
+            <button
+              type="button"
+              className={`${styles.btn} ${styles.btnEval} ${styles.btnSuccess}`}
+            >
               <span className={styles.evalIcon}>
                 <IconCheck size={14} strokeWidth={1.8} />
               </span>
@@ -717,8 +713,8 @@ export default function StyleguidePage() {
           <p className={styles.sectionIntro}>
             El MVP de vocab-1000 <strong>no usa formularios</strong> (sin login, sin búsqueda, sin
             texto libre — toda la entrada es por <span className={styles.mono}>click</span> o
-            teclado en botones). Esta sección queda intencionalmente vacía hasta que un proyecto
-            del arnés churrerIA necesite estos componentes.
+            teclado en botones). Esta sección queda intencionalmente vacía hasta que un proyecto del
+            arnés churrerIA necesite estos componentes.
           </p>
           <div className={styles.emptyState}>Sin componentes en este momento.</div>
         </section>
@@ -908,15 +904,14 @@ export default function StyleguidePage() {
           </div>
           <p className={styles.sectionIntro}>
             Mensajes informativos persistentes (no toasts). Diseñados sobrios — bordes laterales
-            3px, sin sombra. El <strong>warning</strong> es el que se usa para HU-010
-            (memory-only).
+            3px, sin sombra. El <strong>warning</strong> es el que se usa para HU-010 (memory-only).
           </p>
 
           <div className={`${styles.banner} ${styles.bannerWarning}`}>
             <IconWarningTri />
             <div>
-              Este navegador no guardará tu progreso entre sesiones. Considera usar otro o
-              abandonar el modo privado.
+              Este navegador no guardará tu progreso entre sesiones. Considera usar otro o abandonar
+              el modo privado.
             </div>
           </div>
           <div className={`${styles.banner} ${styles.bannerInfo}`}>
@@ -947,9 +942,8 @@ export default function StyleguidePage() {
           </div>
           <p className={styles.sectionIntro}>
             El rediseño respira mucho más que la versión anterior. Container max{" "}
-            <span className={styles.mono}>1100px</span> en desktop, columna única en mobile, todo
-            el espacio del Turno está concentrado verticalmente con la palabra en el centro
-            óptico.
+            <span className={styles.mono}>1100px</span> en desktop, columna única en mobile, todo el
+            espacio del Turno está concentrado verticalmente con la palabra en el centro óptico.
           </p>
 
           <p className={styles.subhead}>Breakpoints</p>
@@ -966,8 +960,7 @@ export default function StyleguidePage() {
               <div className={styles.bpName}>tablet/laptop</div>
               <div className={styles.bpRange}>820 – 1100px</div>
               <div className={styles.bpDesc}>
-                DirectionCards en dos columnas. Stage centrado. Botones de evaluación lado a
-                lado.
+                DirectionCards en dos columnas. Stage centrado. Botones de evaluación lado a lado.
               </div>
             </div>
             <div className={styles.bpCard}>
@@ -982,8 +975,8 @@ export default function StyleguidePage() {
           <p className={styles.subhead}>Containers</p>
           <ul className={styles.containersList}>
             <li>
-              <span className={styles.mono}>.main</span> · max-width 1100px, padding lateral
-              32–64px según breakpoint.
+              <span className={styles.mono}>.main</span> · max-width 1100px, padding lateral 32–64px
+              según breakpoint.
             </li>
             <li>
               <span className={styles.mono}>.home-hero</span> · max-width 820px, alineado a
@@ -993,8 +986,7 @@ export default function StyleguidePage() {
               <span className={styles.mono}>.turno</span> · max-width 880px, centrado.
             </li>
             <li>
-              <span className={styles.mono}>.fin</span> · max-width 720px, centrado, texto
-              centrado.
+              <span className={styles.mono}>.fin</span> · max-width 720px, centrado, texto centrado.
             </li>
             <li>
               <span className={styles.mono}>.modal</span> · max-width 480px.

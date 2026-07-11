@@ -1,4 +1,9 @@
-import { POS_LABEL_FULL, POS_LABEL_SHORT, type Direction, type PartOfSpeech } from "@/catalog/types";
+import {
+  type Direction,
+  type PartOfSpeech,
+  POS_LABEL_FULL,
+  POS_LABEL_SHORT,
+} from "@/catalog/types";
 import styles from "./Acepciones.module.css";
 
 type AcepcionesProps = {
@@ -21,7 +26,7 @@ type AcepcionesProps = {
 export function Acepciones({ answers, pos, destLang }: AcepcionesProps) {
   if (answers.length > 3) {
     throw new Error(
-      `Violación §4.11 funcional v3: answers.length=${answers.length} excede el cap operativo de 3.`,
+      `Violación §4.11 funcional v3: answers.length=${answers.length} excede el cap operativo de 3.`
     );
   }
   const length = answers.length as 1 | 2 | 3;
@@ -37,7 +42,7 @@ export function Acepciones({ answers, pos, destLang }: AcepcionesProps) {
           </li>
         ))}
       </ul>
-      <p className={styles.pos} aria-label={posLabelFull}>
+      <p className={styles.pos}>
         <span aria-hidden="true">· </span>
         <span className={styles.posShort}>{posLabelShort}</span>
         <span className={styles.posFull}>{` (${posLabelFull})`}</span>

@@ -33,7 +33,10 @@
   border-radius: var(--radius-md);
   color: var(--muted);
   font-size: 1.25rem;
-  transition: background 120ms ease, color 120ms ease, border-color 120ms ease;
+  transition:
+    background 120ms ease,
+    color 120ms ease,
+    border-color 120ms ease;
 }
 .resetIcon:hover {
   background: var(--bg-2);
@@ -135,7 +138,9 @@
   font-size: 1rem;
   font-weight: 500;
   text-decoration: none;
-  transition: background 150ms ease, border-color 150ms ease;
+  transition:
+    background 150ms ease,
+    border-color 150ms ease;
 }
 .linkButton:hover {
   background: var(--bg-2);

@@ -1,12 +1,12 @@
 "use client";
 
+import styles from "@/app/page.module.css";
 import { DirectionButton } from "@/components/DirectionButton";
 import { DirectionCard } from "@/components/DirectionCard";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { useHydrated } from "@/lib/use-hydrated";
 import { useGameStore } from "@/store/game";
-import styles from "@/app/page.module.css";
 
 /**
  * HOME del producto. Renderiza HOME-A/B/C según el progreso persistido.
@@ -49,7 +49,7 @@ export function HomeClient() {
 
         {variant === "A" && (
           <>
-            <p className={styles.intro}>// Elige cómo quieres jugar</p>
+            <p className={styles.intro}>{"//"} Elige cómo quieres jugar</p>
             <nav className={styles.directions} aria-label="Elegir dirección de juego">
               <DirectionButton from="Español" to="Inglés" href="/jugar/es-en" />
               <DirectionButton from="Inglés" to="Español" href="/jugar/en-es" />
@@ -59,7 +59,7 @@ export function HomeClient() {
 
         {variant !== "A" && (
           <>
-            <p className={styles.intro}>// Retoma o empieza una dirección</p>
+            <p className={styles.intro}>{"//"} Retoma o empieza una dirección</p>
             <div className={styles.cards}>
               <DirectionCard direction="es_en" from="Español" to="Inglés" />
               <DirectionCard direction="en_es" from="Inglés" to="Español" />

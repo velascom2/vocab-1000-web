@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import styles from "./error.module.css";
 
-export default function Error({
+export default function ErrorPage({
   error,
   unstable_retry,
 }: {
@@ -17,7 +17,8 @@ export default function Error({
   return (
     <div className={styles.container} role="alert">
       <p className={styles.message}>
-        No se ha podido cargar el juego.<br />
+        No se ha podido cargar el juego.
+        <br />
         Recarga la página o vuelve a intentarlo más tarde.
       </p>
       <button type="button" className={styles.retryBtn} onClick={unstable_retry}>

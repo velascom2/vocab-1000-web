@@ -11,29 +11,29 @@
 
 :root {
   /* Fondos */
-  --bg: #F6F2EB;          /* papel cálido */
-  --bg-2: #EFEAE0;        /* hover sutil, chips inertes */
-  --surface: #FBF8F2;     /* cards, modal, superficies elevadas */
+  --bg: #f6f2eb; /* papel cálido */
+  --bg-2: #efeae0; /* hover sutil, chips inertes */
+  --surface: #fbf8f2; /* cards, modal, superficies elevadas */
 
   /* Texto */
-  --ink: #1B1A17;         /* primario, botón primario */
-  --ink-2: #3A3833;       /* secundario, hover primary */
-  --muted: #666259;       /* labels mono, microcopy — WCAG AA 4.5:1 sobre --bg/--surface (fix v1.1.0) */
-  --muted-2: #6D6963;     /* microcopy sutil, separadores tipográficos — WCAG AA 4.5:1 sobre --bg/--bg-2/--surface (fix v1.1.0). Antes #A8A498 daba 2.23:1 (FAIL) cuando se usaba como texto en /styleguide, Acepciones, DirectionSwitch. */
+  --ink: #1b1a17; /* primario, botón primario */
+  --ink-2: #3a3833; /* secundario, hover primary */
+  --muted: #666259; /* labels mono, microcopy — WCAG AA 4.5:1 sobre --bg/--surface (fix v1.1.0) */
+  --muted-2: #6d6963; /* microcopy sutil, separadores tipográficos — WCAG AA 4.5:1 sobre --bg/--bg-2/--surface (fix v1.1.0). Antes #A8A498 daba 2.23:1 (FAIL) cuando se usaba como texto en /styleguide, Acepciones, DirectionSwitch. */
 
   /* Bordes */
-  --rule: #D8D2C4;        /* cards, separadores */
-  --rule-2: #E7E1D2;      /* carriles, divisores sutiles */
+  --rule: #d8d2c4; /* cards, separadores */
+  --rule-2: #e7e1d2; /* carriles, divisores sutiles */
 
   /* Acento (verde esmeralda) */
-  --accent: #1F6F5C;
-  --accent-ink: #0E3D32;
-  --accent-bg: #E4EEE9;
+  --accent: #1f6f5c;
+  --accent-ink: #0e3d32;
+  --accent-bg: #e4eee9;
 
   /* Semánticos */
-  --success: #1F6F5C;     /* = --accent (intencional) */
-  --danger: #A8392E;
-  --danger-bg: #F1DDD9;
+  --success: #1f6f5c; /* = --accent (intencional) */
+  --danger: #a8392e;
+  --danger-bg: #f1ddd9;
 
   /* Familias (las cargan next/font/google y las expone como CSS vars
      en <html className=...>). Mantengo el fallback aquí por robustez. */
@@ -64,7 +64,7 @@
 
   /* Sombras */
   --shadow-card: 0 1px 0 rgba(0, 0, 0, 0.02), 0 1px 2px rgba(0, 0, 0, 0.04);
-  --shadow-lift: 0 1px 0 rgba(0, 0, 0, 0.03), 0 8px 24px -8px rgba(0, 0, 0, 0.10);
+  --shadow-lift: 0 1px 0 rgba(0, 0, 0, 0.03), 0 8px 24px -8px rgba(0, 0, 0, 0.1);
   --shadow-modal: 0 24px 64px -16px rgba(0, 0, 0, 0.28);
 
   /* Safe area (futura WebView Capacitor — fase 2) */
@@ -142,8 +142,11 @@ button:focus-visible {
   *,
   *::before,
   *::after {
+    /* biome-ignore lint/complexity/noImportantStyles: accessibility override must win component animations. */
     animation-duration: 0.001ms !important;
+    /* biome-ignore lint/complexity/noImportantStyles: accessibility override must win component animations. */
     animation-iteration-count: 1 !important;
+    /* biome-ignore lint/complexity/noImportantStyles: accessibility override must win component animations. */
     transition-duration: 0.001ms !important;
   }
 }

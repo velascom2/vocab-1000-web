@@ -4,35 +4,37 @@ import { test, expect } from "@playwright/test";
  * Regresión: issue #1 — el catálogo tenía solo 5/8 palabras mock.
  * Verifica que el catálogo real NGSL está cargado en producción.
  */
-test("catálogo carga al menos 500 palabras en_es", async ({ page }) => {
-  await page.goto("/jugar/en-es");
-  await page.waitForLoadState("networkidle");
+for (const direction of ["en-es", "es-en"] as const) {
+  test(`catálogo carga variedad real en ${direction}`, async ({ page }) => {
+    await page.goto(`/jugar/${direction}`);
+    await page.waitForLoadState("networkidle");
 
-  // Recoge los prompts de los primeros 10 turnos para verificar variedad
-  const prompts = new Set<string>();
+    // Recoge los prompts de los primeros 10 turnos para verificar variedad.
+    const prompts = new Set<string>();
 
-  for (let i = 0; i < 10; i++) {
-    const promptEl = page.locator("h2").first();
-    await expect(promptEl).toBeVisible({ timeout: 5000 });
-    const text = (await promptEl.textContent()) ?? "";
-    prompts.add(text.trim());
+    for (let i = 0; i < 10; i++) {
+      const promptEl = page.locator("h2").first();
+      await expect(promptEl).toBeVisible({ timeout: 5000 });
+      const text = (await promptEl.textContent()) ?? "";
+      prompts.add(text.trim());
 
-    const mostrar = page.locator("button", { hasText: /mostrar/i });
-    if (await mostrar.count() > 0) {
-      await mostrar.click();
-      await page.waitForTimeout(200);
+      const mostrar = page.locator("button", { hasText: /mostrar/i });
+      if ((await mostrar.count()) > 0) {
+        await mostrar.click();
+        await page.waitForTimeout(200);
+      }
+
+      const acerto = page.locator("button", { hasText: /acerté/i });
+      if ((await acerto.count()) > 0) {
+        await acerto.click();
+        await page.waitForTimeout(200);
+      }
     }
 
-    const acerto = page.locator("button", { hasText: /acerté/i });
-    if (await acerto.count() > 0) {
-      await acerto.click();
-      await page.waitForTimeout(200);
-    }
-  }
-
-  // 10 turnos deben mostrar al menos 5 palabras distintas (el mock solo tenía 5 en total)
-  expect(prompts.size).toBeGreaterThan(4);
-});
+    // 10 turnos deben mostrar al menos 5 palabras distintas (el mock solo tenía 5 en total).
+    expect(prompts.size).toBeGreaterThan(4);
+  });
+}
 
 test("catálogo no usa datos mock (version no contiene 'mock')", async ({
   page,

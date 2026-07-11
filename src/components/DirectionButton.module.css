@@ -7,7 +7,7 @@
   height: 48px;
   padding: 0 var(--space-6);
   background: var(--accent);
-  color: #FBFBF7;
+  color: #fbfbf7;
   border-radius: 999px;
   font-family: var(--font-sans);
   font-size: 15px;
@@ -15,12 +15,14 @@
   letter-spacing: -0.005em;
   text-decoration: none;
   box-shadow: var(--shadow-card);
-  transition: background 0.15s ease, transform 0.12s ease;
+  transition:
+    background 0.15s ease,
+    transform 0.12s ease;
 }
 
 .button:hover {
   background: color-mix(in srgb, var(--accent) 88%, black);
-  color: #FBFBF7;
+  color: #fbfbf7;
 }
 
 .button:active {

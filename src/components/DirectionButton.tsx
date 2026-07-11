@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { IconPlay } from "./icons";
 import styles from "./DirectionButton.module.css";
+import { IconPlay } from "./icons";
 
 type DirectionButtonProps = {
   from: string;

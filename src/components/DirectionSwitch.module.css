@@ -31,7 +31,10 @@
   font-size: 0.875rem;
   font-family: inherit;
   min-height: 32px;
-  transition: background 120ms ease, border-color 120ms ease, color 120ms ease;
+  transition:
+    background 120ms ease,
+    border-color 120ms ease,
+    color 120ms ease;
 }
 
 .switchBtn:hover {

@@ -14,11 +14,7 @@ export function generateStaticParams() {
   return [{ direction: "es-en" }, { direction: "en-es" }];
 }
 
-export default async function JugarPage({
-  params,
-}: {
-  params: Promise<{ direction: string }>;
-}) {
+export default async function JugarPage({ params }: { params: Promise<{ direction: string }> }) {
   const { direction: urlSlug } = await params;
   const direction = URL_TO_DIRECTION[urlSlug];
   if (!direction || !DIRECTIONS.includes(direction)) {

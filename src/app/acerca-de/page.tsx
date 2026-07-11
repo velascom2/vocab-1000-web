@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { Header } from "@/components/Header";
 import styles from "./page.module.css";
 
 export const metadata = {
@@ -26,8 +26,8 @@ export default function AcercaDePage() {
             >
               New General Service List (NGSL)
             </a>
-            , una lista de las palabras más frecuentes del inglés, desarrollada
-            por Charles Browne, Brent Culligan y Joseph Phillips.
+            , una lista de las palabras más frecuentes del inglés, desarrollada por Charles Browne,
+            Brent Culligan y Joseph Phillips.
           </p>
           <p className={styles.license}>
             Licencia:{" "}

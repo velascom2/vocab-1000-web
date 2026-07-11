@@ -16,7 +16,7 @@
 import { create } from "zustand";
 import { catalog as mockCatalog } from "@/catalog/data/catalog";
 import type { Direction, Group } from "@/catalog/types";
-import { detectStorage, load, save, type StorageMode } from "@/lib/persistence";
+import { detectStorage, load, type StorageMode, save } from "@/lib/persistence";
 import { reinsertRandom, shuffle } from "@/lib/shuffle";
 
 const STORAGE_KEY = "vocab1000.progress";
@@ -127,8 +127,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
     const mode = await detectStorage();
     const loaded = await load<PersistedProgress>(STORAGE_KEY, EMPTY_PROGRESS);
     // Migración / invalidación si el catálogo cambió
-    const valid =
-      loaded.schemaVersion === 2 && loaded.catalogVersion === mockCatalog.version;
+    const valid = loaded.schemaVersion === 2 && loaded.catalogVersion === mockCatalog.version;
     set({
       schemaVersion: 2,
       catalogVersion: mockCatalog.version,
@@ -178,7 +177,9 @@ export const useGameStore = create<GameStore>((set, get) => ({
       directions: { ...s.directions, [dirKey]: next },
       phase: "prompt",
     });
-    schedulePersist(snapshotPersist({ ...s, directions: { ...s.directions, [dirKey]: next } } as GameStore));
+    schedulePersist(
+      snapshotPersist({ ...s, directions: { ...s.directions, [dirKey]: next } } as GameStore)
+    );
   },
 
   markFalle: () => {
@@ -199,7 +200,9 @@ export const useGameStore = create<GameStore>((set, get) => ({
       directions: { ...s.directions, [dirKey]: next },
       phase: "prompt",
     });
-    schedulePersist(snapshotPersist({ ...s, directions: { ...s.directions, [dirKey]: next } } as GameStore));
+    schedulePersist(
+      snapshotPersist({ ...s, directions: { ...s.directions, [dirKey]: next } } as GameStore)
+    );
   },
 
   switchDirection: () => {
@@ -224,7 +227,9 @@ export const useGameStore = create<GameStore>((set, get) => ({
       directions: { ...s.directions, [direction]: fresh },
       phase: "prompt",
     });
-    schedulePersist(snapshotPersist({ ...s, directions: { ...s.directions, [direction]: fresh } } as GameStore));
+    schedulePersist(
+      snapshotPersist({ ...s, directions: { ...s.directions, [direction]: fresh } } as GameStore)
+    );
   },
 
   currentGroup: () => {

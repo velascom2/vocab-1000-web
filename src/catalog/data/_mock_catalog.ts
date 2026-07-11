@@ -50,11 +50,7 @@ export const mockCatalog: Catalog = {
       pos: "verb",
       prompt: "take",
       answers: ["agarrar", "tomar", "llevar"],
-      senseIds: [
-        "mock-verb-take-agarrar",
-        "mock-verb-take-tomar",
-        "mock-verb-take-llevar",
-      ],
+      senseIds: ["mock-verb-take-agarrar", "mock-verb-take-tomar", "mock-verb-take-llevar"],
     },
     {
       groupId: "en_es:adjective:good",

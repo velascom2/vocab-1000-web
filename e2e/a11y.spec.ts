@@ -52,6 +52,13 @@ test("/jugar/en-es TURNO-1", async ({ page, context }) => {
   expect(await scan(page, "TURNO-1")).toEqual([]);
 });
 
+test("/jugar/es-en TURNO-1", async ({ page, context }) => {
+  await context.clearCookies();
+  await page.goto("/jugar/es-en");
+  await page.waitForLoadState("networkidle");
+  expect(await scan(page, "TURNO-1 es-en")).toEqual([]);
+});
+
 test("/jugar/en-es TURNO-2 (acepciones reveladas)", async ({ page }) => {
   await page.goto("/jugar/en-es");
   await page.waitForLoadState("networkidle");
@@ -59,6 +66,15 @@ test("/jugar/en-es TURNO-2 (acepciones reveladas)", async ({ page }) => {
   await mostrar.click();
   await page.waitForTimeout(200);
   expect(await scan(page, "TURNO-2")).toEqual([]);
+});
+
+test("/jugar/es-en TURNO-2 (acepciones reveladas)", async ({ page }) => {
+  await page.goto("/jugar/es-en");
+  await page.waitForLoadState("networkidle");
+  const mostrar = page.locator("button", { hasText: /mostrar/i });
+  await mostrar.click();
+  await page.waitForTimeout(200);
+  expect(await scan(page, "TURNO-2 es-en")).toEqual([]);
 });
 
 // Pantalla "Fin de Ronda" NO se escanea automáticamente:

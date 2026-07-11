@@ -8,7 +8,10 @@ type ProgressDualProps = {
 
 export function ProgressDual({ acertadas, total, turnos }: ProgressDualProps) {
   return (
-    <div className={styles.progress} aria-label={`${acertadas} de ${total} acertadas, ${turnos} turnos jugados`}>
+    <div className={styles.progress}>
+      <span className={styles.srOnly}>
+        {acertadas} de {total} acertadas, {turnos} turnos jugados
+      </span>
       <span className={styles.score}>
         {acertadas}
         <span className={styles.divider}>/</span>

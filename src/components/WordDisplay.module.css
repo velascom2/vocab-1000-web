@@ -16,5 +16,7 @@
 }
 
 @media (min-width: 600px) {
-  .word { font-size: 3rem; }
+  .word {
+    font-size: 3rem;
+  }
 }
